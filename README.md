@@ -1,18 +1,24 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:2563EB,100:06B6D4&amp;height=220&amp;section=header&amp;text=Sai%20Karthik&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=AI%20Developer%20%7C%20Applied%20AI&amp;descAlignY=60&amp;descSize=19" alt="Sai Karthik — AI Developer" />
+
 # Hi, I'm Sai Karthik 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Conversational+AI;Exploring+Small+Language+Models;Engineering+Voice+AI+Systems;Python+%7C+FastAPI+%7C+GPU+Inference)](https://git.io/typing-svg)
 
 ### AI Developer | Applied AI | Conversational & Voice AI
 
 Building intelligent applications across speech, language models, backend engineering and AI infrastructure.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthiksai12/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Saikarthik_12/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saikarthik12-code.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shadipuramsaikarthik@gmail.com)
 
 </div>
 
-## About Me
+---
+
+## 👨‍💻 About Me
 
 I'm an **AI Developer at Synycs Group, Hyderabad**, working on conversational AI, small language models (SLMs), speech processing and AI-powered applications.
 
@@ -22,7 +28,9 @@ I'm an **AI Developer at Synycs Group, Hyderabad**, working on conversational AI
 - ☁️ Experienced with containerized workflows, Linux and AWS.
 - 🎓 B.Tech in Computer Science and Engineering — GITAM, Hyderabad (2026).
 
-## Technical Skills
+---
+
+## 🛠️ Technical Arsenal
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -53,7 +61,9 @@ I'm an **AI Developer at Synycs Group, Hyderabad**, working on conversational AI
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Professional Experience
+---
+
+## 💼 Professional Experience
 
 ### AI Developer — Synycs Group
 *Hyderabad, India*
@@ -63,7 +73,9 @@ I'm an **AI Developer at Synycs Group, Hyderabad**, working on conversational AI
 - Build backend services and integrate AI components into applications.
 - Support containerized development, testing and performance diagnostics.
 
-## Project Highlights
+---
+
+## 🚀 Project Highlights
 
 ### 🎙️ EMIQEN — Conversational AI
 Working on a domain-specific conversational assistant combining voice and text interactions, speech recognition, language understanding and speech synthesis.
@@ -72,6 +84,19 @@ Working on a domain-specific conversational assistant combining voice and text i
 Exploring efficient model inference and resource optimization for constrained computing environments.
 
 *Professional projects are described at a high level to protect proprietary implementation details.*
+
+### AI workflow focus
+
+```mermaid
+flowchart LR
+    A[Voice / Text] --> B[Speech Recognition]
+    B --> C[Language Understanding]
+    C --> D[Response Generation]
+    D --> E[Speech Synthesis]
+    A --> C
+```
+
+*Illustrative conversational AI workflow, not an internal architecture diagram.*
 
 ### Public Portfolio
 
@@ -82,13 +107,16 @@ Exploring efficient model inference and resource optimization for constrained co
 | [Cloud Resource Security](https://github.com/SaiKarthik12-code/Multi-factor-authentication-and-Authorization-for-cloud-resource-security) | Authentication and authorization |
 | [My Certifications](https://github.com/SaiKarthik12-code/my-certifications) | Professional learning and certifications |
 
-## GitHub Activity
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SaiKarthik12-code&show_icons=true&theme=transparent&hide_border=true)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SaiKarthik12-code&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiKarthik12-code&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SaiKarthik12-code&layout=compact&theme=transparent&hide_border=true)
+<img width="75%" src="https://streak-stats.demolab.com?user=SaiKarthik12-code&amp;theme=transparent&amp;hide_border=true" alt="Contribution streak" />
 
 </div>
 
@@ -98,6 +126,8 @@ Exploring efficient model inference and resource optimization for constrained co
 
 **Always learning, building and exploring practical AI solutions.**
 
-[LinkedIn](https://www.linkedin.com/in/karthiksai12/) · [LeetCode](https://leetcode.com/u/Saikarthik_12/)
+[LinkedIn](https://www.linkedin.com/in/karthiksai12/) · [Portfolio](https://saikarthik12-code.github.io/)
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:2563EB,100:06B6D4&amp;height=100&amp;section=footer" alt="" />
